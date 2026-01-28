@@ -67,6 +67,12 @@ ul {
 }
 
 /* Command Line Styles */
+.terminal-comment {
+  color: #777;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
 .command-line {
   display: flex;
   margin-bottom: 10px;

@@ -9,6 +9,7 @@ const Body = () => {
             
             {/* Skills Section */}
             <div className="terminal-section">
+                <div className="terminal-comment"># --- SKILLS ---</div>
                 <div className="command-line">
                     <span className="prompt">kumara@portfolio:~$</span>
                     <span className="command">cat skills.json</span>
@@ -33,6 +34,7 @@ const Body = () => {
 
             {/* Projects Section */}
             <div className="terminal-section">
+                <div className="terminal-comment"># --- PROJECTS ---</div>
                 <div className="command-line">
                     <span className="prompt">kumara@portfolio:~$</span>
                     <span className="command">./list_projects.sh</span>
@@ -69,6 +71,7 @@ const Body = () => {
 
             {/* Certifications Section */}
             <div className="terminal-section">
+                <div className="terminal-comment"># --- CERTIFICATIONS ---</div>
                 <div className="command-line">
                     <span className="prompt">kumara@portfolio:~$</span>
                     <span className="command">ls -la ./certifications/</span>
@@ -96,6 +99,7 @@ const Body = () => {
 
             {/* CV Section */}
             <div className="terminal-section">
+                <div className="terminal-comment"># --- CV / RESUME ---</div>
                 <div className="command-line">
                     <span className="prompt">kumara@portfolio:~$</span>
                     <span className="command">wget https://mysite.com/my_cv.pdf</span>

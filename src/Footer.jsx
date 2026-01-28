@@ -3,6 +3,7 @@ import React from 'react';
 const Footer = () => {
     return (
         <footer className="terminal-footer">
+            <div style={{ marginTop: '40px' }} className="terminal-comment"># --- CONTACT ---</div>
             <div className="command-line">
                  <span className="prompt">kumara@portfolio:~$</span>
                  <span className="command">echo $CONTACT_INFO</span>
