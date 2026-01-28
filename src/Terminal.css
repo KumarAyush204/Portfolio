@@ -1,0 +1,213 @@
+:root {
+  --term-bg: #0a0a0a;
+  --term-text: #00ff00;
+  --term-highlight: #003300;
+  --term-dim: #008800;
+  --term-cursor: #00ff00;
+  --font-stack: 'Consolas', 'Monaco', 'Courier New', monospace;
+}
+
+body {
+  margin: 0;
+  background-color: var(--term-bg);
+  color: var(--term-text);
+  font-family: var(--font-stack);
+  overflow-x: hidden;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.terminal-container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  min-height: 90vh;
+  box-shadow: 0 0 20px rgba(0, 255, 0, 0.1);
+  border: 1px solid var(--term-dim);
+  border-radius: 5px;
+  background-color: rgba(0, 0, 0, 0.9);
+  position: relative;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--term-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--term-dim); 
+  border-radius: 5px;
+}
+
+/* Header */
+.terminal-header {
+  border-bottom: 1px solid var(--term-dim);
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+/* Common Text Styles */
+a {
+  color: var(--term-text);
+  text-decoration: none;
+  border-bottom: 1px dashed var(--term-dim);
+  transition: all 0.3s;
+}
+
+a:hover {
+  background-color: var(--term-text);
+  color: var(--term-bg);
+}
+
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+/* Command Line Styles */
+.command-line {
+  display: flex;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.prompt {
+  color: #ff00ff; /* Magenta for prompt text like 'user@pc' */
+  margin-right: 10px;
+  white-space: nowrap;
+}
+
+.path {
+  color: #00ffff; /* Cyan for path */
+}
+
+/* Blinking Cursor */
+.cursor {
+  display: inline-block;
+  width: 10px;
+  height: 1.2em;
+  background-color: var(--term-cursor);
+  animation: blink 1s step-end infinite;
+  vertical-align: middle;
+  margin-left: 5px;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* Output Sections */
+.output {
+  margin-bottom: 25px;
+  padding-left: 20px;
+  color: #ddd; 
+  white-space: pre-wrap;
+}
+
+.folder {
+  color: #5555ff;
+  font-weight: bold;
+}
+
+.file {
+  color: #ccc;
+}
+
+.json-key {
+  color: #ffab00;
+}
+
+.json-string {
+  color: #00ff00;
+}
+
+/* Certifications specific */
+.cert-item {
+  margin-bottom: 8px;
+}
+
+.permissions { color: #d7ba7d; margin-right: 10px; }
+.owner { color: #ce9178; margin-right: 10px; }
+.size { color: #b5cea8; margin-right: 10px; }
+.date { color: #569cd6; margin-right: 10px; }
+
+.bg-green {
+  background-color: var(--term-dim);
+  color: white !important;
+  padding: 2px 5px;
+}
+
+/* CV Button */
+.cv-btn {
+  border: 1px solid var(--term-text);
+  background: black;
+  color: var(--term-text);
+  padding: 10px 20px;
+  display: inline-block;
+  margin-top: 10px;
+  cursor: pointer;
+  font-family: inherit;
+}
+.cv-btn:hover {
+  background-color: var(--term-text);
+  color: #000 !important; 
+}
+
+h1, h2, h3, h4 {
+  margin: 0;
+  font-weight: normal;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+  .terminal-container {
+    max-width: 100%;
+    margin: 0;
+    padding: 15px;
+    border: none;
+    border-radius: 0;
+    min-height: 100vh;
+  }
+  
+  .name {
+    font-size: 2rem;
+  }
+  
+  .title {
+    font-size: 1.2rem;
+  }
+  
+  .output {
+    padding-left: 10px;
+    font-size: 0.95em;
+  }
+
+  /* Adjust command line prompt on very small screens */
+  .prompt {
+    font-size: 0.85em;
+    margin-right: 5px;
+  }
+
+  /* File listing cleanup for mobile */
+  .permissions, .owner, .size, .date {
+    display: none;
+  }
+  
+  .cert-item .file::before {
+    content: '> ';
+    color: var(--term-dim);
+  }
+  
+  /* Stack contact info visually */
+  .contact-info div {
+     margin-bottom: 10px;
+     word-break: break-all;
+  }
+  
+  .json-string {
+    word-break: break-word;
+  }
+}

@@ -1,0 +1,162 @@
+:root {
+    --primary-color: #2c3e50;
+    --secondary-color: #3498db;
+    --text-color: #333;
+    --bg-color: #f4f7f6;
+    --white: #ffffff;
+    --section-padding: 40px 20px;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 60px 0;
+    text-align: center;
+}
+
+.name {
+    margin: 0;
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.title {
+    margin: 10px 0 0;
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: var(--secondary-color);
+}
+
+/* Main Content */
+.main-content {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.section {
+    background: var(--white);
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.section h3 {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* Skills */
+.skills-category {
+    margin-bottom: 20px;
+}
+
+.skills-category h4 {
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.skills-category p {
+    margin-top: 0;
+    font-weight: 500;
+}
+
+/* Certifications */
+.cert-list {
+    list-style: none;
+    padding: 0;
+}
+
+.cert-list li {
+    background: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-left: 4px solid var(--secondary-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.verify-link {
+    text-decoration: none;
+    color: var(--secondary-color);
+    font-weight: bold;
+    border: 1px solid var(--secondary-color);
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.verify-link:hover {
+    background-color: var(--secondary-color);
+    color: var(--white);
+}
+
+/* CV Section */
+.cv-button {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: var(--white);
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.cv-button:hover {
+    background-color: #2980b9;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 40px 0 20px;
+    text-align: center;
+}
+
+.footer h3 {
+    margin-top: 0;
+}
+
+.contact-links {
+    margin-bottom: 20px;
+}
+
+.contact-item {
+    margin: 10px 0;
+}
+
+.contact-item a {
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    margin-top: 30px;
+    font-size: 0.9rem;
+    color: #bdc3c7;
+}
