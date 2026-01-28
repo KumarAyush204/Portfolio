@@ -17,10 +17,16 @@ const Body = () => {
                 <div className="output">
                     {`{`}
                     <div style={{ paddingLeft: '20px' }}>
-                        <span className="json-key">"frameworks":</span> <span className="json-string">["MERN Stack", "MongoDB", "Express", "React", "Node.js"]</span>,
+                        <span className="json-key">"frontend_libraries":</span> <span className="json-string">["React", "Bootstrap"]</span>,
+                    </div>
+                    <div style={{ paddingLeft: '20px' }}>
+                        <span className="json-key">"backend_framework":</span> <span className="json-string">["Node.js", "Express"]</span>,
                     </div>
                     <div style={{ paddingLeft: '20px' }}>
                         <span className="json-key">"languages":</span> <span className="json-string">["C++", "Python", "Javascript"]</span>,
+                    </div>
+                    <div style={{ paddingLeft: '20px' }}>
+                        <span className="json-key">"databases":</span> <span className="json-string">["MySQL", "MongoDB"]</span>,
                     </div>
                     <div style={{ paddingLeft: '20px' }}>
                         <span className="json-key">"devops":</span> <span className="json-string">["Git", "Github", "Github Actions", "Docker"]</span>,
